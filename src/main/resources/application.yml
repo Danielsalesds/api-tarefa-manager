@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: API de Tarefa Manager
+  datasource:
+    url: jdbc:postgresql://localhost:5432/tarefaAPI  # Nome do DB configurado no Docker
+    username: dev                                    # Usuário configurado no Docker
+    password: 123                                    # Senha configurada no Docker
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update                              # Cria/atualiza tabelas automaticamente
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+server:
+  port: 8082

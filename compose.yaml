@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: 'postgres:17'
+    environment:
+      - 'POSTGRES_DB=tarefaAPI'
+      - 'POSTGRES_PASSWORD=123'
+      - 'POSTGRES_USER=dev'
+    ports:
+      - '5432:5432'
+    volumes:
+      - ./data:/var/lib/postgresql/data
+
+
+
+
